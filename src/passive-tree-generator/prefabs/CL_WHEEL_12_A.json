@@ -1,0 +1,154 @@
+{
+  "id": "CL_WHEEL_12_A",
+  "tier": "large",
+  "maxOrbit": 3,
+  "background": "PSGroupBackground3",
+  "sockets": [
+    {
+      "id": "S0",
+      "orbit": 2,
+      "angleDeg": 0,
+      "role": "entry"
+    }
+  ],
+  "nodes": [
+    {
+      "key": "O0",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 0.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O1",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 30.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O2",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 60.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O3",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 90.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O4",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 120.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O5",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 150.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O6",
+      "role": "notable",
+      "orbit": 3,
+      "angleDeg": 180.0,
+      "archetype": "NOTABLE"
+    },
+    {
+      "key": "O7",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 210.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O8",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 240.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O9",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 270.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O10",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 300.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O11",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 330.0,
+      "archetype": "SMALL"
+    }
+  ],
+  "edges": [
+    [
+      "O0",
+      "O1"
+    ],
+    [
+      "O1",
+      "O2"
+    ],
+    [
+      "O2",
+      "O3"
+    ],
+    [
+      "O3",
+      "O4"
+    ],
+    [
+      "O4",
+      "O5"
+    ],
+    [
+      "O5",
+      "O6"
+    ],
+    [
+      "O6",
+      "O7"
+    ],
+    [
+      "O7",
+      "O8"
+    ],
+    [
+      "O8",
+      "O9"
+    ],
+    [
+      "O9",
+      "O10"
+    ],
+    [
+      "O10",
+      "O11"
+    ],
+    [
+      "O11",
+      "O0"
+    ],
+    [
+      "S0",
+      "O0"
+    ]
+  ]
+}

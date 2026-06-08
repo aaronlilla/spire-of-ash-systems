@@ -1,0 +1,73 @@
+{
+  "id": "CL_CHAIN_6_A",
+  "tier": "medium",
+  "maxOrbit": 2,
+  "background": "PSGroupBackground2",
+  "sockets": [
+    {
+      "id": "S0",
+      "orbit": 2,
+      "angleDeg": 30,
+      "role": "entry"
+    }
+  ],
+  "nodes": [
+    {
+      "key": "N0",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 45,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "N1",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 60,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "N2",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 75,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "N3",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 90,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "N4",
+      "role": "notable",
+      "orbit": 2,
+      "angleDeg": 105,
+      "archetype": "NOTABLE"
+    }
+  ],
+  "edges": [
+    [
+      "S0",
+      "N0"
+    ],
+    [
+      "N0",
+      "N1"
+    ],
+    [
+      "N1",
+      "N2"
+    ],
+    [
+      "N2",
+      "N3"
+    ],
+    [
+      "N3",
+      "N4"
+    ]
+  ]
+}

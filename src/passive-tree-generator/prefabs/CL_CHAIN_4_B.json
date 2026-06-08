@@ -1,0 +1,51 @@
+{
+  "id": "CL_CHAIN_4_B",
+  "tier": "small",
+  "maxOrbit": 2,
+  "background": "PSGroupBackground2",
+  "sockets": [
+    {
+      "id": "S0",
+      "orbit": 2,
+      "angleDeg": 150,
+      "role": "entry"
+    }
+  ],
+  "nodes": [
+    {
+      "key": "N0",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 135,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "N1",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 120,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "N2",
+      "role": "notable",
+      "orbit": 2,
+      "angleDeg": 105,
+      "archetype": "NOTABLE"
+    }
+  ],
+  "edges": [
+    [
+      "S0",
+      "N0"
+    ],
+    [
+      "N0",
+      "N1"
+    ],
+    [
+      "N1",
+      "N2"
+    ]
+  ]
+}

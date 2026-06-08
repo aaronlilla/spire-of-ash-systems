@@ -1,0 +1,84 @@
+{
+  "id": "CL_FORK_7_B",
+  "tier": "medium",
+  "maxOrbit": 2,
+  "background": "PSGroupBackground2",
+  "sockets": [
+    {
+      "id": "S0",
+      "orbit": 2,
+      "angleDeg": 135,
+      "role": "entry"
+    }
+  ],
+  "nodes": [
+    {
+      "key": "T0",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 150,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "L0",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 165,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "L1",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 180,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "L2",
+      "role": "notable",
+      "orbit": 2,
+      "angleDeg": 195,
+      "archetype": "NOTABLE"
+    },
+    {
+      "key": "R0",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 120,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "R1",
+      "role": "notable",
+      "orbit": 2,
+      "angleDeg": 105,
+      "archetype": "NOTABLE"
+    }
+  ],
+  "edges": [
+    [
+      "S0",
+      "T0"
+    ],
+    [
+      "T0",
+      "L0"
+    ],
+    [
+      "L0",
+      "L1"
+    ],
+    [
+      "L1",
+      "L2"
+    ],
+    [
+      "T0",
+      "R0"
+    ],
+    [
+      "R0",
+      "R1"
+    ]
+  ]
+}

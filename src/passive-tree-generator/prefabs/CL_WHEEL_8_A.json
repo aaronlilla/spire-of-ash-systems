@@ -1,0 +1,110 @@
+{
+  "id": "CL_WHEEL_8_A",
+  "tier": "medium",
+  "maxOrbit": 3,
+  "background": "PSGroupBackground3",
+  "sockets": [
+    {
+      "id": "S0",
+      "orbit": 2,
+      "angleDeg": 0,
+      "role": "entry"
+    }
+  ],
+  "nodes": [
+    {
+      "key": "O0",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 0.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O1",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 45.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O2",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 90.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O3",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 135.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O4",
+      "role": "notable",
+      "orbit": 3,
+      "angleDeg": 180.0,
+      "archetype": "NOTABLE"
+    },
+    {
+      "key": "O5",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 225.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O6",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 270.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O7",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 315.0,
+      "archetype": "SMALL"
+    }
+  ],
+  "edges": [
+    [
+      "O0",
+      "O1"
+    ],
+    [
+      "O1",
+      "O2"
+    ],
+    [
+      "O2",
+      "O3"
+    ],
+    [
+      "O3",
+      "O4"
+    ],
+    [
+      "O4",
+      "O5"
+    ],
+    [
+      "O5",
+      "O6"
+    ],
+    [
+      "O6",
+      "O7"
+    ],
+    [
+      "O7",
+      "O0"
+    ],
+    [
+      "S0",
+      "O0"
+    ]
+  ]
+}

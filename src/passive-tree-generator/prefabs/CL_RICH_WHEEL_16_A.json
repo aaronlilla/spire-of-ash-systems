@@ -1,0 +1,186 @@
+{
+  "id": "CL_RICH_WHEEL_16_A",
+  "tier": "large",
+  "maxOrbit": 4,
+  "background": "PSGroupBackground3",
+  "sockets": [
+    {
+      "id": "S0",
+      "orbit": 2,
+      "angleDeg": 0,
+      "role": "entry"
+    }
+  ],
+  "nodes": [
+    {
+      "key": "CENTER",
+      "role": "notable",
+      "orbit": 0,
+      "angleDeg": 0,
+      "archetype": "NOTABLE"
+    },
+    {
+      "key": "O2_0",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 45,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O2_1",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 135,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O2_2",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 225,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O2_3",
+      "role": "small",
+      "orbit": 2,
+      "angleDeg": 315,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O3_0",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O3_1",
+      "role": "notable",
+      "orbit": 3,
+      "angleDeg": 45,
+      "archetype": "NOTABLE"
+    },
+    {
+      "key": "O3_2",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 90,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O3_3",
+      "role": "notable",
+      "orbit": 3,
+      "angleDeg": 135,
+      "archetype": "NOTABLE"
+    },
+    {
+      "key": "O3_4",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 180,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O3_5",
+      "role": "notable",
+      "orbit": 3,
+      "angleDeg": 225,
+      "archetype": "NOTABLE"
+    },
+    {
+      "key": "O3_6",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 270,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O3_7",
+      "role": "notable",
+      "orbit": 3,
+      "angleDeg": 315,
+      "archetype": "NOTABLE"
+    },
+    {
+      "key": "O4_0",
+      "role": "small",
+      "orbit": 4,
+      "angleDeg": 22.5,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O4_1",
+      "role": "small",
+      "orbit": 4,
+      "angleDeg": 67.5,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O4_2",
+      "role": "small",
+      "orbit": 4,
+      "angleDeg": 112.5,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O4_3",
+      "role": "small",
+      "orbit": 4,
+      "angleDeg": 157.5,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O4_4",
+      "role": "small",
+      "orbit": 4,
+      "angleDeg": 202.5,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O4_5",
+      "role": "small",
+      "orbit": 4,
+      "angleDeg": 247.5,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O4_6",
+      "role": "small",
+      "orbit": 4,
+      "angleDeg": 292.5,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O4_7",
+      "role": "small",
+      "orbit": 4,
+      "angleDeg": 337.5,
+      "archetype": "SMALL"
+    }
+  ],
+  "edges": [
+    ["S0", "CENTER"],
+    ["CENTER", "O2_0"],
+    ["CENTER", "O2_1"],
+    ["CENTER", "O2_2"],
+    ["CENTER", "O2_3"],
+    ["O2_0", "O3_0"],
+    ["O2_0", "O3_1"],
+    ["O2_1", "O3_2"],
+    ["O2_1", "O3_3"],
+    ["O2_2", "O3_4"],
+    ["O2_2", "O3_5"],
+    ["O2_3", "O3_6"],
+    ["O2_3", "O3_7"],
+    ["O3_0", "O4_0"],
+    ["O3_1", "O4_1"],
+    ["O3_2", "O4_2"],
+    ["O3_3", "O4_3"],
+    ["O3_4", "O4_4"],
+    ["O3_5", "O4_5"],
+    ["O3_6", "O4_6"],
+    ["O3_7", "O4_7"]
+  ]
+}

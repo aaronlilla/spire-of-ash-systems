@@ -1,0 +1,132 @@
+{
+  "id": "CL_WHEEL_10_A",
+  "tier": "large",
+  "maxOrbit": 3,
+  "background": "PSGroupBackground3",
+  "sockets": [
+    {
+      "id": "S0",
+      "orbit": 2,
+      "angleDeg": 0,
+      "role": "entry"
+    }
+  ],
+  "nodes": [
+    {
+      "key": "O0",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 0.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O1",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 36.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O2",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 72.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O3",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 108.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O4",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 144.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O5",
+      "role": "notable",
+      "orbit": 3,
+      "angleDeg": 180.0,
+      "archetype": "NOTABLE"
+    },
+    {
+      "key": "O6",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 216.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O7",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 252.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O8",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 288.0,
+      "archetype": "SMALL"
+    },
+    {
+      "key": "O9",
+      "role": "small",
+      "orbit": 3,
+      "angleDeg": 324.0,
+      "archetype": "SMALL"
+    }
+  ],
+  "edges": [
+    [
+      "O0",
+      "O1"
+    ],
+    [
+      "O1",
+      "O2"
+    ],
+    [
+      "O2",
+      "O3"
+    ],
+    [
+      "O3",
+      "O4"
+    ],
+    [
+      "O4",
+      "O5"
+    ],
+    [
+      "O5",
+      "O6"
+    ],
+    [
+      "O6",
+      "O7"
+    ],
+    [
+      "O7",
+      "O8"
+    ],
+    [
+      "O8",
+      "O9"
+    ],
+    [
+      "O9",
+      "O0"
+    ],
+    [
+      "S0",
+      "O0"
+    ]
+  ]
+}
